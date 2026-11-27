@@ -18,6 +18,8 @@ A playable casino for FiveM with table games, slot machines, horse racing and a 
 
 ## Installation
 
+The resource is made to work with [The Diamond Casino MLO](https://forum.cfx.re/t/the-diamond-casino-enterable-mlo/832067)
+
 1. Download the resource and put the `shattered_casino` folder in your server's `resources` folder.
 2. Make sure OneSync is enabled, your server uses game build **2060 or newer**, and `oxmysql` is connected to your database.
 3. Load your casino interior. The default positions are for the GTA Online casino interior; adjust `config/locations.lua` and the game configs if your map uses a different layout. IPLs can be added in `Config.Atmosphere.Ipls` if your map resource does not load them.
